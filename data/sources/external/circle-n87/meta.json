@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; SLP polish, then the tie system (all near-minimal triangles equal) solved by Newton iteration in 57-digit arithmetic; coordinates truncated toward zero (32 decimals) and checked exactly inside the disk."
+ "ref": "Zeel Patel, December 2026: one point removed from this site's circle n=88 record, then sequential-LP max-min re-optimisation of the remaining 87",
+ "credit": "Zeel Patel, December 2026",
+ "note": "Derived from the circle n = 88 record on this site (Sudermann-Merx, December 2026) by removing one point and re-optimising the remaining 87 with sequential linear programming. Coordinates are double-precision values truncated toward zero and checked exactly inside the disk."
 }
